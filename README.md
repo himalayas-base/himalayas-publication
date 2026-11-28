@@ -31,8 +31,7 @@ Submitted to _Bioinformatics Advances_.
 
 ## Repository Structure
 
-This repository is organized around six publication notebooks and their supporting
-data and figure exports.
+This repository contains publication notebooks and their supporting data and figure exports.
 
 ### Notebooks
 
@@ -42,6 +41,7 @@ data and figure exports.
 - `supp_fig_2.ipynb`: Supplementary Figure S2 - matrix-perturbation robustness of the seven headline Gene Ontology Biological Process annotations from the Fig. 1B parent-level reference analysis (`data/gi_pcc_sampled.tsv`)
 - `supp_fig_3.ipynb`: Supplementary Figure S3 - related-tool capability comparison from a curated capability table; no external dataset and no competing tool is run
 - `supp_fig_4.ipynb`: Supplementary Figure S4 - WIOD non-biological country-sector input-output matrix portability example (downloaded at runtime)
+- `go_categories.ipynb`: supplementary BP/CC/MF cluster tables rendered from the accepted comparison; final figure numbering is left to manuscript assembly
 
 ### Data
 
@@ -143,6 +143,8 @@ python go_categories_table.py
 ```
 
 The workflow was verified on the PyPI 0.0.16 release with Python 3.8.12, NumPy 1.20.1, pandas 1.4.1, SciPy 1.10.1 and Matplotlib 3.4.3. Outputs are the [readable HTML table](tables/go_categories/go_categories.html), [long-form TSV](tables/go_categories/go_categories.tsv) and [run metadata](tables/go_categories/metadata.json). The TSV retains all 21 cluster/category entries, full term names, cluster size, k/K/n/N and full-precision p/q values; `NA` marks unavailable term statistics if no significant term is present. Metadata records parameters, input/output checksums, cluster memberships and the actual package path, source hashes and versions. The existing figure notebooks and their installation instructions are unchanged.
+
+Open `go_categories.ipynb` from the repository root to render the same table in the cluster-panel style of Supplementary Figure S2. It reads the saved TSV and checks its metadata checksum without rerunning the analysis. Run all cells to export `png/go_categories/go_categories.png` at 300 DPI for Word and `tables/go_categories/go_categories.pdf` as a vector figure. The notebook leaves figure numbering to manuscript assembly.
 
 ## Citation
 
