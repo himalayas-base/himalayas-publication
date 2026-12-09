@@ -25,6 +25,7 @@ Submitted to _Bioinformatics Advances_.
 
 ## Documentation and Tutorials
 
+- **Web App:** [Explore your data without installing Python](https://himalayas.funcscape.org).
 - **Docs:** [himalayas-base.github.io/himalayas-docs](https://himalayas-base.github.io/himalayas-docs)
 - **Tutorial Notebook Repository:** [github.com/himalayas-base/himalayas-docs](https://github.com/himalayas-base/himalayas-docs)
 - **Core Package Repository:** [github.com/himalayas-base/himalayas](https://github.com/himalayas-base/himalayas)
