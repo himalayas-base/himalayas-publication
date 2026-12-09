@@ -4,10 +4,10 @@
 [![License](https://img.shields.io/badge/license-BSD%203--Clause-blue.svg)](LICENSE)
 
 > [!CAUTION]
-> This repository is designed to work with `himalayas==0.0.16`. To ensure compatibility with these notebooks, please run:
+> This repository is designed to work with `himalayas==0.0.17`. To ensure compatibility with these notebooks, please run:
 >
 > ```bash
-> pip install himalayas==0.0.16
+> pip install himalayas==0.0.17
 > ```
 
 This repository contains publication datasets and workflows presented in **HiMaLAYAS: enrichment-based annotation and visualization of hierarchically clustered matrices**. HiMaLAYAS treats dendrogram-defined clusters as statistical units, tests categorical annotations for enrichment, controls multiple testing, and renders significant annotations alongside clusters.
@@ -83,7 +83,7 @@ source himalayas-env/bin/activate
 
 ```bash
 python -m pip install --upgrade pip
-pip install "himalayas==0.0.16" jupyter numpy pandas scipy matplotlib pyreadr
+pip install "himalayas==0.0.17" jupyter numpy pandas scipy matplotlib pyreadr
 ```
 
 ### Step 4: Launch Jupyter
@@ -142,13 +142,13 @@ Open the notebook you want to run (`fig_1.ipynb`, `fig_2.ipynb`, or `supp_fig_1.
 
 `go_categories_table.py` reproduces the accepted basic tutorial's BP/CC/MF comparison on the same seven yeast clusters, with separate global BH correction in each category. It uses the existing matrix and BP mapping plus the [bundled CC/MF inputs and preparation record](data/go_categories/README.md).
 
-Run from this repository with the publication dependency `himalayas==0.0.16`:
+Run from this repository with the publication dependency `himalayas==0.0.17`:
 
 ```bash
 python go_categories_table.py
 ```
 
-The workflow was verified on the PyPI 0.0.16 release with Python 3.8.12, NumPy 1.20.1, pandas 1.4.1, SciPy 1.10.1 and Matplotlib 3.4.3. Outputs are the [readable HTML table](tables/go_categories/go_categories.html), [long-form TSV](tables/go_categories/go_categories.tsv) and [run metadata](tables/go_categories/metadata.json). The TSV retains all 21 cluster/category entries, full term names, cluster size, k/K/n/N and full-precision p/q values; `NA` marks unavailable term statistics if no significant term is present. Metadata records parameters, input/output checksums, cluster memberships and the actual package path, source hashes and versions. The underlying analyses and installation instructions are unchanged.
+The workflow was verified with HiMaLAYAS 0.0.17, Python 3.12.8, NumPy 1.26.4, pandas 2.3.3, SciPy 1.17.0 and Matplotlib 3.10.8. Outputs are the [readable HTML table](tables/go_categories/go_categories.html), [long-form TSV](tables/go_categories/go_categories.tsv) and [run metadata](tables/go_categories/metadata.json). The TSV retains all 21 cluster/category entries, full term names, cluster size, k/K/n/N and full-precision p/q values; `NA` marks unavailable term statistics if no significant term is present. Metadata records parameters, input/output checksums, cluster memberships and the actual package path, source hashes and versions. The underlying analyses and installation instructions are unchanged.
 
 Open `supp_fig_1.ipynb` from the repository root to render the same table in the cluster-panel style of Supplementary Figure S3. It reads the saved TSV and checks its metadata checksum without rerunning the analysis. Run all cells to export `png/supp_fig_1/go_category_comparison.png` at 300 DPI for Word and `tables/go_categories/go_category_comparison.pdf` as a vector figure.
 

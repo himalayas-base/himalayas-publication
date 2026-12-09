@@ -1086,51 +1086,49 @@
     ]
   },
   "environment": {
-    "executable": "/Users/irahorecka/anaconda3/bin/python",
-    "himalayas": "0.0.16",
+    "executable": "/Users/irahorecka/.pyenv/versions/himalayas/bin/python",
+    "himalayas": "0.0.17",
     "install_origin": {
-      "archive_info": {
-        "hash": "sha256=54a5f8209621e01da43ff7f857365236c298bbd60a64484e26f3afdc8ea6deb4",
-        "hashes": {
-          "sha256": "54a5f8209621e01da43ff7f857365236c298bbd60a64484e26f3afdc8ea6deb4"
-        }
+      "dir_info": {
+        "editable": true
       },
-      "url": "file:///tmp/himalayas-publication-support/wheels/himalayas-0.0.16-py3-none-any.whl"
+      "url": "file:///Users/irahorecka/Desktop/harddrive_desktop/PhD/University%20of%20Toronto/Rost%20Lab/GitHub/himalayas"
     },
-    "matplotlib": "3.4.3",
-    "numpy": "1.20.1",
-    "package_path": "/private/tmp/himalayas-publication-support/release/himalayas",
-    "pandas": "1.4.1",
-    "python": "3.8.12",
-    "scipy": "1.10.1"
+    "matplotlib": "3.10.8",
+    "numpy": "1.26.4",
+    "package_path": "/Users/irahorecka/Desktop/harddrive_desktop/PhD/University of Toronto/Rost Lab/GitHub/himalayas/src/himalayas",
+    "pandas": "2.3.3",
+    "python": "3.12.8",
+    "scipy": "1.17.0"
   },
-  "generator_sha256": "66d1387f2d2d815f67f90a58f3c1c780a8a8f3db17a94c31de662b904d4eab40",
+  "generator_sha256": "005dbfc418db4be3bb036dc702f590f7dd6d67bf311397d5afdb4c830c7dfdcf",
   "inputs_sha256": {
     "data/gi_pcc_sampled.tsv": "29990c13b2926409d474da36388e084f905702ee540b7cce3c600d5c2145f88a",
     "data/go_bp_name_to_orfs.json": "c2f90b8a657cee82879b030743b86cb9e0d4c9491b2100c245ded90542386acf",
     "data/go_categories/go_cc_mf_provenance.md": "2c67776180ec143ce9afe7679772e050f5310e98e989f176525bc878d624b46b",
     "data/go_categories/go_cc_name_to_orfs.json": "536308f16874ad3ff9be3c1d2be39be9e021ef165f73b0e98fb17cfbc2bc1be2",
     "data/go_categories/go_mf_name_to_orfs.json": "715dca6cf8645d2992e4c3161c5c99afab94a060bcddda451934c75a9c41f526",
-    "data/go_categories/prepare_mappings.py": "71d15e427c0b1fc5bf12f731818515ef3f008e0e69d7b32f6eb4e4ddf3b203ca"
+    "data/go_categories/prepare_mappings.py": "78f932ab52ae54c0234f3a263d7c156fd6187eda673f300d35da2e50f654d920"
   },
   "outputs_sha256": {
     "go_categories.html": "b7d04c2b983ce931d3769eb3fe42ad59d794b50502be2829551749e57ca14646",
     "go_categories.tsv": "0a7e067e3a9259695886b246aabee42e29c72b68b7fdb8744b858ddfd5d76f6c"
   },
   "package_source_sha256": {
-    "__init__.py": "8b48ec6cde268d85859d7fad1f662b0e793c0cb69a4c654a292be20c7a92bdc7",
+    "__init__.py": "907741316608e2dcb807c384651e3109fbcf2921cdaabcd8ed268ce722388a57",
     "core/__init__.py": "918d8c8d7e0cfe9253a332ac9199d11713af9d4a1f98a6a4cfbfc64f6d11812e",
-    "core/analysis.py": "a3371214d76a875dcdc215612ce9a3fbf9fb6fefc4ca0d4a77fb6b764b800543",
-    "core/annotations.py": "ea141b7603209ccd98f38fd8baf8ec868b9bb20aa10fc9144a9f2d934153d809",
+    "core/_labels.py": "fb7c95c192714689b793e75c0937f5b6b3f689b3a0933f90744f076461bb2f93",
+    "core/analysis.py": "5d88e711d2d68ba14d8ae7f042f8420ff6c16b5592be7b7c5c91cafab62259f2",
+    "core/annotations.py": "3e5ba13f600305770409880c822192b38f99b38b3820b8c67f24b01b8c8824f7",
     "core/clustering.py": "316a38c3852d9abe280192eab18052e3197bbfe2890fec0dee4e066202f602bd",
-    "core/enrichment.py": "2e92b78fcbfb27892c5d3fe71cfb3458032fd7806d5488b203807624ff05674d",
-    "core/layout.py": "91399dca3cab177722b0440fa350512a38bd48e8b658108c0ce0565c89709282",
-    "core/matrix.py": "8b410eae3cae5679f5c8164b5cebcdc73da4f987840f988f9db2259110e515db",
-    "core/results.py": "13ef72eb15379d78c72ee12a4b0c2170c52294b1e4a95bc40b72ca04ebaade1b",
+    "core/enrichment.py": "4341b2ad4b5e50c7dba5df70da3348a51f061a394850c1eb1d873b0e372036fb",
+    "core/layout.py": "edc7e9e8b607676fd84b31332c7f867e1ea842071db4ebbdd8a0e7e26f8fa5b3",
+    "core/matrix.py": "e240fb34e172c9cd00e19918297b985a01cf30ae088776010d3057dae6b0bde5",
+    "core/results.py": "401e3f49744badf6b7ee77eb9f0af94b1e260b96bb8bf49fab066660b6e06f22",
     "plot/__init__.py": "c401bd7e60f4709a544fe846228b89d1483b1a31f291031ed1063491b1fb78f2",
-    "plot/condensed_dendrogram.py": "11e849f093ce4e2b0565c32f07f19ea36ebb1e02a9779c3069ad3ee0676a993c",
-    "plot/plotter.py": "d6115fb130e8e0220714fdf8490a8f2296ae2ac2f99951c94dc88d34935d244b",
-    "plot/renderers/__init__.py": "2525e84181ee0e60c7397ef7e055d95b604b6acbed5f9f7771391eb1fae7a98a",
+    "plot/condensed_dendrogram.py": "66755cb68ef285a2f2213e2b13b1463f66dd1477f1996f16bdcb85e60280e479",
+    "plot/plotter.py": "1b9b788881d1b89a79261053f8c3d0958501cbacd626372bef4f13523da1fac8",
+    "plot/renderers/__init__.py": "2c712c20ca1b8cb28dccff0f2a9631afb71cff68f2f4600d2d254668c280a138",
     "plot/renderers/_cluster_label_data.py": "8c3e5df060d384dd07fb1c5d7864b8d588e7271c9792f1a92f545983e0dbb4a3",
     "plot/renderers/_cluster_label_types.py": "4b6eca99ee53ef5fb23010487cfe424ba72a0ba0a06f7022bcb8588c05ee166d",
     "plot/renderers/_cluster_span.py": "766f638e1d0c7dea54a3472178402e49756ba7d4289a68f2ac2315528b7744f6",
@@ -1140,15 +1138,18 @@
     "plot/renderers/_track_rendering.py": "600117e61fe025b74a0aa10633adfd77aea78c3dff49ae2c3d5f1bc9585a389d",
     "plot/renderers/axes.py": "ec88c740038a16471895e7c9cae3993443742d36ecb3fc3ea32089e0e2ea4eee",
     "plot/renderers/base.py": "6137355954f7c2a6f8403eb36bb59fd342b5ac264bd3ea43b96862e4fb0d1375",
-    "plot/renderers/cluster_bar.py": "3bff44e11d1c4a55717229e49c2fd71c9f67eedbc829820f8fea4a46d56ea777",
+    "plot/renderers/cluster_bar.py": "ec02f4deaf4ccf86d128a91e22f239f2f04c8f7df2416460e5a8afda9147048b",
     "plot/renderers/cluster_labels.py": "7fb74e753bd91dae47448f667f9b19b42cd27469ab1a88d71c91c35db31add56",
-    "plot/renderers/colorbar.py": "34cc6e0db22a53c8178c0840934a4167f951be2cbc34a521b656b3ded6481462",
+    "plot/renderers/col_dendrogram.py": "43c751344f4d54cda124a4407aa59ad6497f9606b38fbdf5a5e36825c265bc2f",
+    "plot/renderers/col_label_bar.py": "55f092951b0c1ac8624eafa3f71400ca1cf49d673b309b184054170886b82c4e",
+    "plot/renderers/colorbar.py": "ce8a1afb265dc423ba9e57ba0136e6ff792f6722291fc2454c3deb5115a8505a",
     "plot/renderers/compact_labels.py": "d9bfd3aa4e46ac467df61d77fc2a23543b15bc801233ff8d916ca31355d449ff",
-    "plot/renderers/dendrogram.py": "ab7b230055f317a10c07c9a67e2cd38d2224993be372a2621ac7a4565b4b3dc8",
+    "plot/renderers/cut_line.py": "4e12fd6ea20757d46603d5a13ef611a5399b74a7ed9bd3429245b2d90f7385f4",
+    "plot/renderers/dendrogram.py": "fafd56a59f765165215d9e24b369d53cdf6ee5fb650b6261f967dab288ff51cd",
     "plot/renderers/label_bar.py": "7ef43897f4d0e9ebbc8734f11d020709df7665fe932377cade110063cd082397",
     "plot/renderers/label_legend.py": "8afc080502a668dc126001248f49c495c5bb5eb5f2c61a455597a1218b905f64",
     "plot/renderers/matrix.py": "ea8d6d686a73d24eca65acb57b8668448bad506fc9731390689b75d4d3be5675",
-    "plot/style.py": "5a5cd7f0daa09f83df77e1cca6f1a09ef47a8847f74c6ab0e34fb0ecf7de6e1b",
+    "plot/style.py": "20c3c460740ca554761babe655109d7f58150ab89fabcc4fc2d2bc032bd38f01",
     "plot/track_layout.py": "0d881dbff8803661074341b90f340f858cb7671284a6f133090a6d677d69a12e",
     "util/__init__.py": "b3ce96449c24a9dcf24aa2e865096394e5e56d9be877bb73630c9319ab9ec4d1",
     "util/warnings.py": "d3b0cb46bbfd26733d3f92ebf7cb2c71cf5d61f439c3e9af91137a291a348060"
