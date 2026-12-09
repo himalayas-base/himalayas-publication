@@ -114,7 +114,8 @@ def main():
                 text = "No significant term"
             cells.append(f"<td>{text}</td>")
         html_rows.append("<tr>" + "".join(cells) + "</tr>")
-    html = '''<!doctype html>
+    html = (
+        """<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yeast GO category annotations</title>
@@ -126,7 +127,10 @@ th:first-child {width: 4rem;} .q {font-size: .9em; color: #444; white-space: now
 </style></head><body><h1>Yeast GO category annotations</h1>
 <p>Top significant term per cluster and category (q &le; 0.05). BH correction is applied separately within each category.</p>
 <table><thead><tr><th scope="col">Cluster</th><th scope="col">BP</th><th scope="col">CC</th><th scope="col">MF</th></tr></thead><tbody>
-'''+ "\n".join(html_rows) + "\n</tbody></table></body></html>\n"
+"""
+        + "\n".join(html_rows)
+        + "\n</tbody></table></body></html>\n"
+    )
     html_path = output / "go_categories.html"
     html_path.write_text(html, encoding="utf-8")
 
@@ -160,9 +164,12 @@ th:first-child {width: 4rem;} .q {font-size: .9em; color: #444; white-space: now
         },
         "inputs_sha256": {
             str(path.relative_to(root)): sha256(path)
-            for path in [matrix_path, *inputs.values(),
-                         root / "data/go_categories/go_cc_mf_provenance.md",
-                         root / "data/go_categories/prepare_mappings.py"]
+            for path in [
+                matrix_path,
+                *inputs.values(),
+                root / "data/go_categories/go_cc_mf_provenance.md",
+                root / "data/go_categories/prepare_mappings.py",
+            ]
         },
         "generator_sha256": sha256(Path(__file__)),
         "category_summary": summary,
